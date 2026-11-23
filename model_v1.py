@@ -94,7 +94,7 @@ eq = IFN_Virus_Model()
 N = 128
 grid = SphericalSymGrid(radius = [0, N], shape = 3*N)
 T = 500 #end time
-save_movie = False
+save_movie = True
 
 rho_h = ScalarField(grid, 1, label = 'Density of healthy cells')
 rho_i = ScalarField(grid, 0, label = 'Density of infected cells')
@@ -125,6 +125,7 @@ dep_variable = densityplot(rho_l, storage.times, grid.axes_coords[0])
 plt.xlabel('Time')
 plt.ylabel('Space')
 plt.colorbar(dep_variable, label='Density of Lockdown Cells')
+plt.show()
 
 #%%
 #save movie

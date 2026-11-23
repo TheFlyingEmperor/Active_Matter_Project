@@ -123,6 +123,7 @@ dep_variable = densityplot(rho_l, storage.times, grid.axes_coords[0])
 plt.xlabel('Time')
 plt.ylabel('Space')
 plt.colorbar(dep_variable, label='Density of Healthy Cells')
+plt.show()
 
 #%%
 #save movie
