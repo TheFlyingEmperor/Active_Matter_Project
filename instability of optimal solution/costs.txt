@@ -1,0 +1,10 @@
+suboptimal solution (k_uptake = 1) cost at k_enter = 0.075 (perturbed case): 1478.17
+
+optimal solution cost in perturbed case: 13892.45
+
+suboptimal solution cost at nominal case: 467.96
+
+optimal solution cost (kuptake = 10) at k_enter = 0.3 (nominal case):
+
+
+
