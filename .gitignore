@@ -1,0 +1,7 @@
+# macOS folder metadata
+.DS_Store
+._*
+
+# Python caches
+__pycache__/
+*.pyc
