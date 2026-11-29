@@ -54,7 +54,7 @@ if __name__ == "__main__":
         fig, axes = plt.subplots(3, len(res), figsize=(3.2 * len(res), 8), sharex=True, sharey=True)
         for col, (_, k, t, r, d) in enumerate(res):
             damaged = 1 - d[:, 0] - d[:, 2]               # infected + dead
-            for row, (f, name) in enumerate([(d[:, 1], r"$\rho_i$"), (d[:, 2], r"$\rho_l$"), (damaged, "infected+dead")]):
+            for row, (f, name) in enumerate([(d[:, 1], "infected ρ_i"), (d[:, 2], "lockdown ρ_l"), (damaged, "infected+dead")]):
                 ax = axes[row, col]
                 im = ax.pcolormesh(t / 60, r, f.T, shading="auto", cmap="viridis", vmin=0, vmax=max(f.max(), 1e-12))
                 fig.colorbar(im, ax=ax)
