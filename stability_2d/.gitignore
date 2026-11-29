@@ -1,0 +1,2 @@
+# raw simulation output: large (>100 MB) and regenerable by rerunning the scripts
+*.npz
